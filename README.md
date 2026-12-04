@@ -72,7 +72,7 @@ Highlights: [`microsoft/terminal`](https://github.com/microsoft/terminal/pulls?q
 
 ### Recent activity
 <!--START_SECTION:activity-->
-1. ℹ️ Reopened PR [#7](https://github.com/HomeOps/HASS-Samsung-Dongle-Local/pull/7) in [HomeOps/HASS-Samsung-Dongle-Local](https://github.com/HomeOps/HASS-Samsung-Dongle-Local)
+1. 💪 Opened PR [#9](https://github.com/HomeOps/Samsung-Legacy-Local/pull/9) in [HomeOps/Samsung-Legacy-Local](https://github.com/HomeOps/Samsung-Legacy-Local)
 <!--END_SECTION:activity-->
 
 ### GitHub stats
