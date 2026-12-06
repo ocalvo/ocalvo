@@ -72,7 +72,7 @@ Highlights: [`microsoft/terminal`](https://github.com/microsoft/terminal/pulls?q
 
 ### Recent activity
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#9](https://github.com/HomeOps/Samsung-Legacy-Local/pull/9) in [HomeOps/Samsung-Legacy-Local](https://github.com/HomeOps/Samsung-Legacy-Local)
+1. 🎉 Merged PR [#1089](https://github.com/Lucaslhm/Flipper-IRDB/pull/1089) in [Lucaslhm/Flipper-IRDB](https://github.com/Lucaslhm/Flipper-IRDB)
 <!--END_SECTION:activity-->
 
 ### GitHub stats
