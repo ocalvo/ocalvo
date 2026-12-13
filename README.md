@@ -72,7 +72,7 @@ Highlights: [`microsoft/terminal`](https://github.com/microsoft/terminal/pulls?q
 
 ### Recent activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1089](https://github.com/Lucaslhm/Flipper-IRDB/pull/1089) in [Lucaslhm/Flipper-IRDB](https://github.com/Lucaslhm/Flipper-IRDB)
+1. 💪 Opened PR [#504892](https://github.com/microsoft/winget-pkgs/pull/504892) in [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs)
 <!--END_SECTION:activity-->
 
 ### GitHub stats
