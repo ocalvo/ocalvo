@@ -72,7 +72,7 @@ Highlights: [`microsoft/terminal`](https://github.com/microsoft/terminal/pulls?q
 
 ### Recent activity
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#504892](https://github.com/microsoft/winget-pkgs/pull/504892) in [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs)
+1. 💪 Opened PR [#180](https://github.com/HomeOps/ESPHome-Midea-XYE/pull/180) in [HomeOps/ESPHome-Midea-XYE](https://github.com/HomeOps/ESPHome-Midea-XYE)
 <!--END_SECTION:activity-->
 
 ### GitHub stats
