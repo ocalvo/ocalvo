@@ -72,7 +72,7 @@ Highlights: [`microsoft/terminal`](https://github.com/microsoft/terminal/pulls?q
 
 ### Recent activity
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#180](https://github.com/HomeOps/ESPHome-Midea-XYE/pull/180) in [HomeOps/ESPHome-Midea-XYE](https://github.com/HomeOps/ESPHome-Midea-XYE)
+1. 💪 Opened PR [#16](https://github.com/shoji-labs/VTree/pull/16) in [shoji-labs/VTree](https://github.com/shoji-labs/VTree)
 <!--END_SECTION:activity-->
 
 ### GitHub stats
