@@ -72,7 +72,7 @@ Highlights: [`microsoft/terminal`](https://github.com/microsoft/terminal/pulls?q
 
 ### Recent activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#505834](https://github.com/microsoft/winget-pkgs/pull/505834) in [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs)
+1. 🎉 Merged PR [#96](https://github.com/shoji-labs/wmux/pull/96) in [shoji-labs/wmux](https://github.com/shoji-labs/wmux)
 <!--END_SECTION:activity-->
 
 ### GitHub stats
