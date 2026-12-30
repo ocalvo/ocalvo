@@ -72,7 +72,7 @@ Highlights: [`microsoft/terminal`](https://github.com/microsoft/terminal/pulls?q
 
 ### Recent activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#3](https://github.com/shoji-labs/wosh/pull/3) in [shoji-labs/wosh](https://github.com/shoji-labs/wosh)
+1. 🎉 Merged PR [#7](https://github.com/shoji-labs/wosh/pull/7) in [shoji-labs/wosh](https://github.com/shoji-labs/wosh)
 <!--END_SECTION:activity-->
 
 ### GitHub stats
